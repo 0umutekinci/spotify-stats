@@ -44,7 +44,7 @@ These are Spotify platform limitations, not bugs in this app:
 1. **Clone the repo**
 
    ```bash
-   git clone https://github.com/<you>/vvuzy-spotify-stats.git
+   git clone https://github.com/0umutekinci/vvuzy-spotify-stats.git
    cd vvuzy-spotify-stats
    ```
 
